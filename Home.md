@@ -1,7 +1,10 @@
 Welcome to the Jogos-Digitais wiki!
 
-Nome do Grupo: PYCHADS
+# PYCHADS
 
-Integrantes: Antônio Biasotti 
-Augusto Koshiyama
-Benjamin Kim
+### Integrantes:
+* Antônio Biasotti
+* Augusto Koshiyama 
+* Benjamin Kim
+* Enzo Cecone
+* Gabriel Cabral
